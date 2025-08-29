@@ -1,0 +1,51 @@
+/* ----------------STOPWATCH------------------------------------------------------------------------------------------------------ */
+.stopwatch{
+  display: flex;
+  flex-direction: column;
+  place-items: center;
+  border: 5px solid black;
+  border-radius: 50px;
+  background-color: rgba(255, 255, 255, 0.605);
+  padding: 30px 100px;
+  /* margin: 10px 100px; */
+  /* margin-top: 250px; */
+}
+.display{
+  font-size: 5rem;
+  font-family: monospace;
+  color: #605e5e;
+  font-weight: bold;
+  text-shadow: #191a16;
+  margin-bottom: 20px;
+}
+.controls button{
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  margin: 5px;
+  min-width: 125px;
+  border: none;
+  cursor: pointer;
+  transition: 1s ease;
+  color: aliceblue;
+}
+.controls .start-button{
+  background-color: rgb(46, 236, 46);
+}
+.controls .start-button:hover{
+  background-color: rgba(7, 118, 7, 0.669);
+}
+.controls .stop-button{
+  background-color: rgb(241, 34, 30);
+}
+.controls .stop-button:hover{
+  background-color: rgb(141, 14, 5);
+}
+.controls .reset-button{
+  background-color: rgb(31, 212, 215); 
+}
+.controls .reset-button:hover{
+  background-color: rgba(11, 109, 189, 0.842);
+}
+/* --------------------------------------------------------------------------------------- */
+
